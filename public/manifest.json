@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "基金实时估值",
+  "version": "1.0.0",
+  "description": "个人基金实时估值追踪工具",
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://fundgz.1234567.com.cn/*",
+    "https://api.fund.eastmoney.com/*",
+    "https://fundgz.1234567.com.cn/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "查看基金实时估值"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}
