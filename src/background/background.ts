@@ -5,7 +5,8 @@ import {
   saveFunds, 
   updateFundData, 
   initStorage,
-  updateMultipleFunds
+  updateMultipleFunds,
+  getSettings
 } from '../utils/storage';
 import { FundData } from '../types/fund';
 
